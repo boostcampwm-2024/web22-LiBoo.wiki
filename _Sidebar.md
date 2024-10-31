@@ -7,7 +7,7 @@
 - [👊 팀 소개](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
 - [⛳️ 그라운드 룰](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [🦕 컨벤션](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [📝 기술 정리](https://www.notion.so/gominzip/12d673f3719e8098ad94ed6b71b10ac0?pvs=4)
+- [📝 기술 정리](https://gominzip.notion.site/12d673f3719e8098ad94ed6b71b10ac0)
 
 ## 데일리 스크럼
 - [🌤️ week1](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=130673f3719e80699dd5000ced72696c&pvs=4)
