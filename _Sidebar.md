@@ -1,6 +1,6 @@
 # LiBoo
 - [홈]()
-- [노션]()
+- [노션](https://gominzip.notion.site/TEAM-127673f3719e803faf63c70322560d3b?pvs=4)
 - [주요 기능]()
 
 ## 팀
