@@ -16,7 +16,7 @@
 - [week1](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week1-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## 회고
-- [week1]()
+- [week1](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week1-%ED%9A%8C%EA%B3%A0)
 
 ## 발표
 - [week1]()
