@@ -13,7 +13,7 @@
 - [week1](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week1-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ## 회의록
-- [week1]()
+- [week1](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week1-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## 회고
 - [week1]()
