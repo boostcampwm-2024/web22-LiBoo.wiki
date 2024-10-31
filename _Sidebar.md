@@ -10,7 +10,7 @@
 - [기술 정리](https://www.notion.so/gominzip/12d673f3719e8098ad94ed6b71b10ac0?pvs=4)
 
 ## 데일리 스크럼
-- [week1]()
+- [week1](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week1-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ## 회의록
 - [week1]()
