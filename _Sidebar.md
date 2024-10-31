@@ -10,10 +10,10 @@
 - [📝 기술 정리](https://www.notion.so/gominzip/12d673f3719e8098ad94ed6b71b10ac0?pvs=4)
 
 ## 데일리 스크럼
-- [🌤️ week1](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week1-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [🌤️ week1](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=130673f3719e80699dd5000ced72696c&pvs=4)
 
 ## 회의록
-- [📄 week1](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week1-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [📄 week1](https://gominzip.notion.site/12d673f3719e80189d36d551568d7e01?v=130673f3719e80f7b032000c212e0338)
 
 ## 회고
 - [💬 week1](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week1-%ED%9A%8C%EA%B3%A0)
