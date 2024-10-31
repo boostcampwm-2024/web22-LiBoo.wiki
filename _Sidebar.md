@@ -1,5 +1,5 @@
 # LiBoo
-- [홈]()
+- [홈](https://github.com/boostcampwm-2024/web22-LiBoo/wiki)
 - [노션](https://gominzip.notion.site/TEAM-127673f3719e803faf63c70322560d3b?pvs=4)
 - [주요 기능](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
 
