@@ -17,6 +17,7 @@
 
 ## 회고
 - [💬 week1](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week1-%ED%9A%8C%EA%B3%A0)
+- [💬 week2](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week2-%ED%9A%8C%EA%B3%A0)
 
 ## 발표
 - [🎤 week1](https://gominzip.notion.site/1-56af3bb7b2314f878667bdbbf99e791f?pvs=4)
