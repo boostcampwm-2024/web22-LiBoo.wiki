@@ -14,6 +14,7 @@
 
 ## 회의록
 - [📄 week1](https://gominzip.notion.site/12d673f3719e80189d36d551568d7e01?v=130673f3719e80f7b032000c212e0338)
+- [📄 week2](https://gominzip.notion.site/12d673f3719e80189d36d551568d7e01?v=137673f3719e80008f58000c64cdb84f)
 
 ## 회고
 - [💬 week1](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week1-%ED%9A%8C%EA%B3%A0)
