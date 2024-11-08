@@ -20,3 +20,4 @@
 
 ## 발표
 - [🎤 week1](https://gominzip.notion.site/1-56af3bb7b2314f878667bdbbf99e791f?pvs=4)
+- [🎤 week2](https://gominzip.notion.site/Week2-Web22-LiBoo-137673f3719e805baab4e0a9855ed885?pvs=4)
