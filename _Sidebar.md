@@ -10,7 +10,8 @@
 - [📝 기술 정리](https://gominzip.notion.site/12d673f3719e8098ad94ed6b71b10ac0)
 
 ## 데일리 스크럼
-- [🌤️ week1](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=130673f3719e80699dd5000ced72696c&pvs=4)
+- [🌤️ week1](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=130673f3719e80699dd5000ced72696c)
+- [🌤️ week2](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=138673f3719e80e399ca000c138b672b)
 
 ## 회의록
 - [📄 week1](https://gominzip.notion.site/12d673f3719e80189d36d551568d7e01?v=130673f3719e80f7b032000c212e0338)
