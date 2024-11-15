@@ -12,15 +12,19 @@
 ## 데일리 스크럼
 - [🌤️ week1](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=130673f3719e80699dd5000ced72696c)
 - [🌤️ week2](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=138673f3719e80e399ca000c138b672b)
+- [🌤️ week3](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=13b673f3719e80d5beab000cfd4eed50&pvs=4)
 
 ## 회의록
 - [📄 week1](https://gominzip.notion.site/12d673f3719e80189d36d551568d7e01?v=130673f3719e80f7b032000c212e0338)
 - [📄 week2](https://gominzip.notion.site/12d673f3719e80189d36d551568d7e01?v=137673f3719e80008f58000c64cdb84f)
+- [📄 week3](https://gominzip.notion.site/12d673f3719e80189d36d551568d7e01?v=13d673f3719e80e4b6a8000ce9cc5a81)
 
 ## 회고
 - [💬 week1](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week1-%ED%9A%8C%EA%B3%A0)
 - [💬 week2](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week2-%ED%9A%8C%EA%B3%A0)
+- [💬 week3](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week3-%ED%9A%8C%EA%B3%A0)
 
 ## 발표
 - [🎤 week1](https://gominzip.notion.site/1-56af3bb7b2314f878667bdbbf99e791f?pvs=4)
 - [🎤 week2](https://gominzip.notion.site/Week2-Web22-LiBoo-137673f3719e805baab4e0a9855ed885?pvs=4)
+- [🎤 week3](https://gominzip.notion.site/Week3-Web22-LiBoo-13e673f3719e80e2a6b0cf5fe10d603a?pvs=4)
