@@ -9,6 +9,16 @@
 - [🦕 컨벤션](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [📝 기술 정리](https://gominzip.notion.site/12d673f3719e8098ad94ed6b71b10ac0)
 
+## 민지
+
+## 영길
+
+## 준서
+
+## 지수
+
+## 창현
+
 ## 데일리 스크럼
 - [🌤️ week1](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=130673f3719e80699dd5000ced72696c)
 - [🌤️ week2](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=138673f3719e80e399ca000c138b672b)
