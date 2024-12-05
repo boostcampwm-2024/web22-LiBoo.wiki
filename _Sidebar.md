@@ -23,6 +23,7 @@
 - [🔁 다시보기를 위한 Node‐Media‐Server, FFMpeg 분석](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%94%81-%EB%8B%A4%EC%8B%9C%EB%B3%B4%EA%B8%B0%EB%A5%BC-%EC%9C%84%ED%95%9C-Node%E2%80%90Media%E2%80%90Server,-FFMpeg-%EB%B6%84%EC%84%9D)
 
 ## 지수
+- [📦 패키지 매니저 및 모노레포 정하기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%93%A6-%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%A7%A4%EB%8B%88%EC%A0%80-%EB%B0%8F-%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-%EC%A0%95%ED%95%98%EA%B8%B0)
 
 ## 창현
 - [:돌고래: Docker, Container, k8s 알아보기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/Docker,-Container,-k8s-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
