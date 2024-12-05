@@ -20,7 +20,7 @@
 
 ### 도커의 컨테이너 공유
 
-![image 1](https://github.com/user-attachments/assets/b4dc6b24-7825-44b2-9139-a375cb57649c)
+![image](https://github.com/user-attachments/assets/483964c8-9e5f-48e1-9575-7163fd5a2251)
 
 ---
 
@@ -28,7 +28,7 @@
 
 커널에서 제공하는 기능인 Cgroup과 Namespace를 잘 활용하여 만든 기술
 
-![image 2](https://github.com/user-attachments/assets/2b1e2495-12e3-4627-8d7c-380b427dbbfa)
+![image 1](https://github.com/user-attachments/assets/b4dc6b24-7825-44b2-9139-a375cb57649c)
 
 - 이미 있던 기술
     - 컨테이너 기술은 완전히 새로운 개념이 아니라, 오랜 기간 존재해왔던 시스템 격리 기술에서 발전한 것
@@ -41,7 +41,7 @@
 
 ### 컨테이너와 VM
 
-![image 3](https://github.com/user-attachments/assets/7f8358cc-1dd8-4fa8-90c6-43d87a2c56c0)
+![image 2](https://github.com/user-attachments/assets/2b1e2495-12e3-4627-8d7c-380b427dbbfa)
 
 - **컨테이너**는 같은 운영체제 커널을 공유하면서 독립적인 환경을 제공합니다. 각 컨테이너는 애플리케이션과 필요한 의존성을 포함하여 호스트 OS의 커널 위에서 실행됩니다.
 - **가상 머신**은 하이퍼바이저를 통해 호스트 시스템에서 여러 개의 게스트 OS를 각각 실행합니다. 이로 인해 더 많은 리소스를 사용하며, 부팅 시간도 컨테이너보다 느립니다.
@@ -51,9 +51,9 @@
 - Docker는 가장 널리 사용되는 컨테이너화 도구로, 애플리케이션을 패키징하고 배포할 수 있도록 해 줌
 - Docker는 컨테이너 이미지를 만들고, 해당 이미지를 컨테이너로 실행할 수 있게 해주며, 이 과정을 간단하게 자동화할 수 있는 다양한 도구와 명령어를 제공
 
-![image 4](https://github.com/user-attachments/assets/583ed9e6-592e-4a86-888e-8e69617391b2)
+![image 3](https://github.com/user-attachments/assets/7f8358cc-1dd8-4fa8-90c6-43d87a2c56c0)
 
-![image](https://github.com/user-attachments/assets/483964c8-9e5f-48e1-9575-7163fd5a2251)
+![image 4](https://github.com/user-attachments/assets/583ed9e6-592e-4a86-888e-8e69617391b2)
 
 ## 배포 전 과정
 
