@@ -155,7 +155,7 @@ export default App;
 
 ### 채팅 보내기
 
-```json
+```jsx
 {
     "ver": "3", // 프로토콜 버전 (버전 정보)
     "cmd": 3101, // 명령 코드 (이벤트의 종류를 나타냄)
@@ -175,7 +175,7 @@ export default App;
 
 ### 채팅 받기
 
-```json
+```jsx
 {
   "svcid": "game",  // 서비스 ID (예: game, 채팅 서비스 등)
   "ver": "1",  // 버전 (서비스의 버전 정보)
