@@ -25,7 +25,7 @@
 ## 지수
 
 ## 창현
-
+- [:돌고래: Docker, Container, k8s 알아보기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/Docker,-Container,-k8s-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
 ## 데일리 스크럼
 - [🌤️ week1](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=130673f3719e80699dd5000ced72696c)
 - [🌤️ week2](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=138673f3719e80e399ca000c138b672b)
