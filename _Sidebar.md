@@ -77,16 +77,11 @@
 </details>
 
 ## 준서
-
-<details>
-  <summary>기술 정리</summary>
-
   - [☕ NestJS를 통한 일관적인 시스템 설계](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%E2%98%95-NestJS%EB%A5%BC-%ED%86%B5%ED%95%9C-%EC%9D%BC%EA%B4%80%EC%A0%81%EC%9D%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%84%A4%EA%B3%84)
   - [✈️ 외부의 사용자가 Object Storage에 접근하지 못하는 권한 제어](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%E2%9C%88%EF%B8%8F-%EC%99%B8%EB%B6%80%EC%9D%98-%EC%82%AC%EC%9A%A9%EC%9E%90%EA%B0%80-Object-Storage%EC%97%90-%EC%A0%91%EA%B7%BC%ED%95%98%EC%A7%80-%EB%AA%BB%ED%95%98%EB%8A%94-%EA%B6%8C%ED%95%9C-%EC%A0%9C%EC%96%B4)
   - [🦢 nestjs에서 swagger 사용해보기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%A6%A2-nestjs%EC%97%90%EC%84%9C-swagger-%EC%82%AC%EC%9A%A9%ED%95%B4%EB%B3%B4%EA%B8%B0)
   - [🛐 NestJS Nginx Request Data Size 문제](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%9B%90-NestJS---Nginx-Request-Data-Size-%EB%AC%B8%EC%A0%9C)
   - [🔁 다시보기를 위한 Node‐Media‐Server, FFMpeg 분석](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%94%81-%EB%8B%A4%EC%8B%9C%EB%B3%B4%EA%B8%B0%EB%A5%BC-%EC%9C%84%ED%95%9C-Node%E2%80%90Media%E2%80%90Server,-FFMpeg-%EB%B6%84%EC%84%9D)
-</details>
 
 ## 지수
 - [📦 패키지 매니저 및 모노레포 정하기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%93%A6-%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%A7%A4%EB%8B%88%EC%A0%80-%EB%B0%8F-%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-%EC%A0%95%ED%95%98%EA%B8%B0)
