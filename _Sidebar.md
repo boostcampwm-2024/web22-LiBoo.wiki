@@ -16,46 +16,59 @@
 ## 영길
 <details>
   <summary>[docker]</summary>
-  <a href="https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%90%AC-%EC%84%9C%EB%B2%84%EB%A5%BC-docker-swarm-%EC%9C%BC%EB%A1%9C-%EA%B4%80%EB%A6%AC%ED%95%B4%EB%B3%B4%EC%9E%90">🐬 서버를 docker swarm 으로 관리해보자</a><br>
-  <a href="https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%90%AC-%5Bdocker%5D-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%EB%81%BC%EB%A6%AC-env-%EA%B3%B5%EC%9C%A0%ED%95%98%EA%B8%B0">🐬 컨테이너끼리 env 공유하기</a><br>
-  <a href="https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%90%AC-%5Bdocker%5D-yarn%E2%80%90berry-workspace-%EB%A5%BC-%EC%B0%BE%EC%A7%80-%EB%AA%BB%ED%95%98%EB%8A%94-%EC%98%A4%EB%A5%98">🐬 yarn‐berry workspace 를 찾지 못하는 오류</a><br>
-  <a href="https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%90%AC-%5Bdocker%5D-.vite-host-0.0.0.0-%EB%A1%9C-%ED%95%B4%EC%95%BC%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0">🐬 .vite host 0.0.0.0 로 해야하는 이유</a>
+  
+  - [🐬 서버를 docker swarm 으로 관리해보자](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%90%AC-%EC%84%9C%EB%B2%84%EB%A5%BC-docker-swarm-%EC%9C%BC%EB%A1%9C-%EA%B4%80%EB%A6%AC%ED%95%B4%EB%B3%B4%EC%9E%90)
+  - [🐬 컨테이너끼리 env 공유하기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%90%AC-%5Bdocker%5D-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%EB%81%BC%EB%A6%AC-env-%EA%B3%B5%EC%9C%A0%ED%95%98%EA%B8%B0)
+  - [🐬 yarn‐berry workspace 를 찾지 못하는 오류](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%90%AC-%5Bdocker%5D-yarn%E2%80%90berry-workspace-%EB%A5%BC-%EC%B0%BE%EC%A7%80-%EB%AA%BB%ED%95%98%EB%8A%94-%EC%98%A4%EB%A5%98)
+  - [🐬 .vite host 0.0.0.0 로 해야하는 이유](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%90%AC-%5Bdocker%5D-.vite-host-0.0.0.0-%EB%A1%9C-%ED%95%B4%EC%95%BC%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
+
 </details>
 
 <details>
   <summary>[infra]</summary>
-  <a href="https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%ED%99%95%EC%9E%A5%EC%84%B1%EC%9D%84-%EA%B3%A0%EB%A0%A4%ED%95%9C-%EC%84%9C%EB%B2%84-%EC%84%A4%EA%B3%84">확장성을 고려한 서버 설계</a><br>
-  <a href="https://github.com/boostcampwm-2024/web22-LiBoo/wiki/ncp-%EC%84%9C%EB%B2%84-%EC%85%8B%ED%8C%85">ncp 서버 셋팅</a><br>
-  <a href="https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-CI-CD-%EC%8B%9C%EA%B0%84-%EC%A4%84%EC%9D%B4%EA%B8%B0">모노레포 CI CD 시간 줄이기</a>
+  
+  - [확장성을 고려한 서버 설계](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%ED%99%95%EC%9E%A5%EC%84%B1%EC%9D%84-%EA%B3%A0%EB%A0%A4%ED%95%9C-%EC%84%9C%EB%B2%84-%EC%84%A4%EA%B3%84)
+  - [ncp 서버 셋팅](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/ncp-%EC%84%9C%EB%B2%84-%EC%85%8B%ED%8C%85)
+  - [모노레포 CI CD 시간 줄이기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-CI-CD-%EC%8B%9C%EA%B0%84-%EC%A4%84%EC%9D%B4%EA%B8%B0)
+
 </details>
 
 <details>
   <summary>[chat]</summary>
-  <a href="https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%EC%B1%84%ED%8C%85-%EC%84%9C%EB%B2%84%EC%97%90-Redis-%EB%A5%BC-%EC%93%B4-%EC%9D%B4%EC%9C%A0">채팅 서버에 Redis 를 쓴 이유</a><br>
-  <a href="https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%EC%B1%84%ED%8C%85-%EC%84%9C%EB%B2%84-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%88%84%EC%88%98-%EB%B0%8F-%EC%B0%A8%EB%8B%A8%EA%B8%B0%EB%8A%A5">채팅 서버 메모리 누수 및 차단기능</a><br>
-  <a href="https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%EC%B1%84%ED%8C%85-%EC%84%9C%EB%B2%84-%E2%80%98%EC%9D%B5%EB%AA%85%E2%80%99-%EA%B8%B0%EB%8A%A5-%EC%9C%A0%EC%A7%80%ED%95%98%EA%B8%B0">채팅 서버 ‘익명’ 기능 유지하기</a><br>
-  <a href="https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%EC%B1%84%ED%8C%85-%EC%84%9C%EB%B2%84-socket.io-adpater">채팅 서버 socket.io adpater</a>
+  
+  - [채팅 서버에 Redis 를 쓴 이유](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%EC%B1%84%ED%8C%85-%EC%84%9C%EB%B2%84%EC%97%90-Redis-%EB%A5%BC-%EC%93%B4-%EC%9D%B4%EC%9C%A0)
+  - [채팅 서버 메모리 누수 및 차단기능](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%EC%B1%84%ED%8C%85-%EC%84%9C%EB%B2%84-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%88%84%EC%88%98-%EB%B0%8F-%EC%B0%A8%EB%8B%A8%EA%B8%B0%EB%8A%A5)
+  - [채팅 서버 ‘익명’ 기능 유지하기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%EC%B1%84%ED%8C%85-%EC%84%9C%EB%B2%84-%E2%80%98%EC%9D%B5%EB%AA%85%E2%80%99-%EA%B8%B0%EB%8A%A5-%EC%9C%A0%EC%A7%80%ED%95%98%EA%B8%B0)
+  - [채팅 서버 socket.io adpater](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%EC%B1%84%ED%8C%85-%EC%84%9C%EB%B2%84-socket.io-adpater)
+
 </details>
 
 <details>
   <summary>[package-manager]</summary>
-  <a href="https://github.com/boostcampwm-2024/web22-LiBoo/wiki/yarn%E2%80%90berry-%EC%9D%98-zero-install-%EB%A5%BC-github-action-%EC%BA%90%EC%8B%9C%EB%A1%9C-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0">yarn‐berry 의 zero install 를 github action 캐시로 이용하기</a>
+  
+  - [yarn‐berry 의 zero install 를 github action 캐시로 이용하기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/yarn%E2%80%90berry-%EC%9D%98-zero-install-%EB%A5%BC-github-action-%EC%BA%90%EC%8B%9C%EB%A1%9C-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0)
+
 </details>
 
 <details>
   <summary>[redis]</summary>
-  <a href="https://github.com/boostcampwm-2024/web22-LiBoo/wiki/redis-%ED%95%99%EC%8A%B5">redis 학습</a>
+  
+  - [redis 학습](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/redis-%ED%95%99%EC%8A%B5)
+
 </details>
 
 <details>
   <summary>[nginx]</summary>
-  <a href="https://github.com/boostcampwm-2024/web22-LiBoo/wiki/nginx-%EC%85%8B%ED%8C%85-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85">nginx 셋팅 트러블 슈팅</a>
+  
+  - [nginx 셋팅 트러블 슈팅](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/nginx-%EC%85%8B%ED%8C%85-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
+
 </details>
 
 <details>
   <summary>[library]</summary>
-  <a href="https://github.com/boostcampwm-2024/web22-LiBoo/wiki/Node%E2%80%90media%E2%80%90server">Node‐media‐server</a><br>
-  <a href="https://github.com/boostcampwm-2024/web22-LiBoo/wiki/Github-Package-%EB%A1%9C-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0">Github Package 로 라이브러리 배포하기</a>
+  
+  - [Node‐media‐server](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/Node%E2%80%90media%E2%80%90server)
+  - [Github Package 로 라이브러리 배포하기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/Github-Package-%EB%A1%9C-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
 </details>
 
 ## 준서
