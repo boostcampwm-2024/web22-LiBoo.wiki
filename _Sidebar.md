@@ -9,6 +9,8 @@
 - [🦕 컨벤션](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [📝 기술 정리](https://gominzip.notion.site/12d673f3719e8098ad94ed6b71b10ac0)
 
+## 공통
+
 ## 민지
 
 ## 영길
