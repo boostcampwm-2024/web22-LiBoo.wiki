@@ -26,7 +26,7 @@
 - [📦 패키지 매니저 및 모노레포 정하기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%93%A6-%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%A7%A4%EB%8B%88%EC%A0%80-%EB%B0%8F-%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-%EC%A0%95%ED%95%98%EA%B8%B0)
 
 ## 창현
-- [[🐬Docker, Container, k8s 알아보기](https://www.notion.so/Docker-Container-k8s-d803d349fd3240eea03d7c5acf1020b0?pvs=21)](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/Docker,-Container,-k8s-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
+- [🐬Docker, Container, k8s 알아보기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/Docker,-Container,-k8s-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
 ## 데일리 스크럼
 - [🌤️ week1](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=130673f3719e80699dd5000ced72696c)
 - [🌤️ week2](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=138673f3719e80e399ca000c138b672b)
