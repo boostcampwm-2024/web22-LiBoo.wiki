@@ -116,10 +116,6 @@
 - [📄 week5](https://www.notion.so/gominzip/12d673f3719e80189d36d551568d7e01?v=221cca57af3f43dd95ada4f61c121f1d&pvs=4)
 - [📄 week6](https://www.notion.so/gominzip/12d673f3719e80189d36d551568d7e01?v=7ab9438fa22b4596bf1255e1d4038ee0&pvs=4)
 
-## 회고
-- [💬 week1](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week1-%ED%9A%8C%EA%B3%A0)
-- [💬 week2](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week2-%ED%9A%8C%EA%B3%A0)
-- [💬 week3](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week3-%ED%9A%8C%EA%B3%A0)
 
 ## 발표
 - [🎤 week1](https://gominzip.notion.site/1-56af3bb7b2314f878667bdbbf99e791f?pvs=4)
