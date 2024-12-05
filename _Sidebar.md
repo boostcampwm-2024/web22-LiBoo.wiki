@@ -95,6 +95,8 @@
 - [🌐웹소켓 알아보기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%8C%90%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
 - [🧑‍💼React‐Query로 안정적인 스트리밍을 위한 로딩 및 에러 관리하기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%92%BCReact%E2%80%90Query%EB%A1%9C-%EC%95%88%EC%A0%95%EC%A0%81%EC%9D%B8-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D%EC%9D%84-%EC%9C%84%ED%95%9C-%EB%A1%9C%EB%94%A9-%EB%B0%8F-%EC%97%90%EB%9F%AC-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 - [📄에러페이지-다루기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%93%84%EC%97%90%EB%9F%AC%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
+- [📗[React‐Query] useQuery속성 : Suspense](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%93%97%5BReact%E2%80%90Query%5D-useQuery%EC%86%8D%EC%84%B1-:-Suspense)
+- [📗[React‐Query] useQuery속성 : onError](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%93%97%5BReact%E2%80%90Query%5D-useQuery%EC%86%8D%EC%84%B1-:-onError)
 
  
 ## 데일리 스크럼
