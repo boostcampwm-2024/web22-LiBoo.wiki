@@ -10,7 +10,7 @@
 - [📝 기술 정리](https://gominzip.notion.site/12d673f3719e8098ad94ed6b71b10ac0)
 
 ## 공통
-
+- [📹 동영상 스트리밍 처리 프로토콜을 알아보자](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%93%B9-%EB%8F%99%EC%98%81%EC%83%81-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D-%EC%B2%98%EB%A6%AC-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C%EC%9D%84-%EC%95%8C%EC%95%84%EB%B3%B4%EC%9E%90)
 ## 민지
 
 ## 영길
