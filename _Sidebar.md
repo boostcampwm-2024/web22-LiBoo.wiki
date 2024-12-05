@@ -43,6 +43,7 @@
 
 ## 창현
 - [🐬Docker, Container, k8s 알아보기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%90%ACDocker,-Container,-k8s-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
+- [🌐웹소켓 알아보기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%8C%90%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0) 
 ## 데일리 스크럼
 - [🌤️ week1](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=130673f3719e80699dd5000ced72696c)
 - [🌤️ week2](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=138673f3719e80e399ca000c138b672b)
