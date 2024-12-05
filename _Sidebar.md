@@ -46,6 +46,10 @@
 
 ## 지수
 - [📦 패키지 매니저 및 모노레포 정하기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%93%A6-%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%A7%A4%EB%8B%88%EC%A0%80-%EB%B0%8F-%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-%EC%A0%95%ED%95%98%EA%B8%B0)
+- [🎰 커스텀 ESLint 만들기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%8E%B0-%EC%BB%A4%EC%8A%A4%ED%85%80-ESLint-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+- [🤺 커스텀 react 스니펫 만들기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%A4%BA-%EC%BB%A4%EC%8A%A4%ED%85%80-react-%EC%8A%A4%EB%8B%88%ED%8E%AB-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+- [📸 반응형 비디오 플레이어 구현: 패딩 탑 기법](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%93%B8-%EB%B0%98%EC%9D%91%ED%98%95-%EB%B9%84%EB%94%94%EC%98%A4-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4-%EA%B5%AC%ED%98%84:-%ED%8C%A8%EB%94%A9-%ED%83%91-%EA%B8%B0%EB%B2%95)
+- [리액트 훅 폼 딥다이브](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%EB%A6%AC%EC%95%A1%ED%8A%B8-%ED%9B%85-%ED%8F%BC-%EB%94%A5%EB%8B%A4%EC%9D%B4%EB%B8%8C)
 
 ## 창현
 - [🐬Docker, Container, k8s 알아보기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%90%ACDocker,-Container,-k8s-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
