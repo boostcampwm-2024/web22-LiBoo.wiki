@@ -103,11 +103,18 @@
 - [🌤️ week1](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=130673f3719e80699dd5000ced72696c)
 - [🌤️ week2](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=138673f3719e80e399ca000c138b672b)
 - [🌤️ week3](https://gominzip.notion.site/12d673f3719e805990c3fda86c89dc42?v=13b673f3719e80d5beab000cfd4eed50&pvs=4)
+- [🌤️ week4](https://www.notion.so/gominzip/12d673f3719e805990c3fda86c89dc42?v=142673f3719e80eaac90000c8544ef33&pvs=4)
+- [🌤️ week5](https://www.notion.so/gominzip/12d673f3719e805990c3fda86c89dc42?v=149673f3719e802dbc7f000c09f03cfb&pvs=4)
+- [🌤️ week6](https://www.notion.so/gominzip/12d673f3719e805990c3fda86c89dc42?v=2d04529e1a104167abe57c9a6926c4d8&pvs=4)
+
 
 ## 회의록
 - [📄 week1](https://gominzip.notion.site/12d673f3719e80189d36d551568d7e01?v=130673f3719e80f7b032000c212e0338)
 - [📄 week2](https://gominzip.notion.site/12d673f3719e80189d36d551568d7e01?v=137673f3719e80008f58000c64cdb84f)
 - [📄 week3](https://gominzip.notion.site/12d673f3719e80189d36d551568d7e01?v=13d673f3719e80e4b6a8000ce9cc5a81)
+- [📄 week4](https://www.notion.so/gominzip/12d673f3719e80189d36d551568d7e01?v=932019d6e2b94871b9562a360ce3fd74&pvs=4)
+- [📄 week5](https://www.notion.so/gominzip/12d673f3719e80189d36d551568d7e01?v=221cca57af3f43dd95ada4f61c121f1d&pvs=4)
+- [📄 week6](https://www.notion.so/gominzip/12d673f3719e80189d36d551568d7e01?v=7ab9438fa22b4596bf1255e1d4038ee0&pvs=4)
 
 ## 회고
 - [💬 week1](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/week1-%ED%9A%8C%EA%B3%A0)
@@ -119,3 +126,4 @@
 - [🎤 week2](https://gominzip.notion.site/Week2-Web22-LiBoo-137673f3719e805baab4e0a9855ed885?pvs=4)
 - [🎤 week3](https://gominzip.notion.site/Week3-Web22-LiBoo-13e673f3719e80e2a6b0cf5fe10d603a?pvs=4)
 - [🎤 week4](https://gominzip.notion.site/Week4-Web22-LiBoo-13e673f3719e80e2a6b0cf5fe10d603a?pvs=4)
+- [🎤 week5](https://gominzip.notion.site/Week5-Web22-LiBoo-14c673f3719e80eeb14fe3f1f668e1fc?pvs=4)
