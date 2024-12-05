@@ -12,7 +12,7 @@
 ## 공통
 - [📹 동영상 스트리밍 처리 프로토콜을 알아보자](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%93%B9-%EB%8F%99%EC%98%81%EC%83%81-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D-%EC%B2%98%EB%A6%AC-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C%EC%9D%84-%EC%95%8C%EC%95%84%EB%B3%B4%EC%9E%90)
 ## 민지
-
+- [🚀 웹 소켓의 실시간 양방향 통신 (feat. WS vs Socket.io)](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%9A%80-%EC%9B%B9-%EC%86%8C%EC%BC%93%EC%9D%98-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%96%91%EB%B0%A9%ED%96%A5-%ED%86%B5%EC%8B%A0-(feat.-WS-vs-Socket.io))
 ## 영길
 <details>
   <summary>[docker]</summary>
