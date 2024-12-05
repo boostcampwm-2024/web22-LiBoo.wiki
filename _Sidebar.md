@@ -13,6 +13,11 @@
 - [📹 동영상 스트리밍 처리 프로토콜을 알아보자](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%93%B9-%EB%8F%99%EC%98%81%EC%83%81-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D-%EC%B2%98%EB%A6%AC-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C%EC%9D%84-%EC%95%8C%EC%95%84%EB%B3%B4%EC%9E%90)
 ## 민지
 - [🚀 웹 소켓의 실시간 양방향 통신 (feat. WS vs Socket.io)](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%9A%80-%EC%9B%B9-%EC%86%8C%EC%BC%93%EC%9D%98-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%96%91%EB%B0%A9%ED%96%A5-%ED%86%B5%EC%8B%A0-(feat.-WS-vs-Socket.io))
+- [🤸‍♂️ 비제어 컴포넌트로 렌더링 최적화 하기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%A4%B8%E2%80%8D%E2%99%82%EF%B8%8F%EB%B9%84%EC%A0%9C%EC%96%B4-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EB%A1%9C-%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%B5%9C%EC%A0%81%ED%99%94-%ED%95%98%EA%B8%B0)
+- [👷‍♀️ Shared Worker로 클라이언트의 소켓 통신 개선하기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%91%B7%E2%80%8D%E2%99%80%EF%B8%8F-Shared-Worker%EB%A1%9C-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8%EC%9D%98-%EC%86%8C%EC%BC%93-%ED%86%B5%EC%8B%A0-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
+- [👨‍👩‍👧‍👦 다중 탭에서 하나의 소켓을 공유할 수 있을까?](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%EB%8B%A4%EC%A4%91-%ED%83%AD%EC%97%90%EC%84%9C-%ED%95%98%EB%82%98%EC%9D%98-%EC%86%8C%EC%BC%93%EC%9D%84-%EA%B3%B5%EC%9C%A0%ED%95%A0-%EC%88%98-%EC%9E%88%EC%9D%84%EA%B9%8C%3F)
+- [🚀 [Socket.io] 클라이언트의 실시간 채팅 구현기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%9A%80-%5BSocket.io%5D-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8%EC%9D%98-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%B1%84%ED%8C%85-%EA%B5%AC%ED%98%84%EA%B8%B0)
+
 ## 영길
 <details>
   <summary>[docker]</summary>
@@ -91,12 +96,12 @@
 - [리액트 훅 폼 딥다이브](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%EB%A6%AC%EC%95%A1%ED%8A%B8-%ED%9B%85-%ED%8F%BC-%EB%94%A5%EB%8B%A4%EC%9D%B4%EB%B8%8C)
 
 ## 창현
-- [🐬Docker, Container, k8s 알아보기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%90%ACDocker,-Container,-k8s-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
-- [🌐웹소켓 알아보기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%8C%90%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
-- [🧑‍💼React‐Query로 안정적인 스트리밍을 위한 로딩 및 에러 관리하기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%92%BCReact%E2%80%90Query%EB%A1%9C-%EC%95%88%EC%A0%95%EC%A0%81%EC%9D%B8-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D%EC%9D%84-%EC%9C%84%ED%95%9C-%EB%A1%9C%EB%94%A9-%EB%B0%8F-%EC%97%90%EB%9F%AC-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
-- [📄에러페이지-다루기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%93%84%EC%97%90%EB%9F%AC%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
-- [📗[React‐Query] useQuery속성 : Suspense](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%93%97%5BReact%E2%80%90Query%5D-useQuery%EC%86%8D%EC%84%B1-:-Suspense)
-- [📗[React‐Query] useQuery속성 : onError](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%93%97%5BReact%E2%80%90Query%5D-useQuery%EC%86%8D%EC%84%B1-:-onError)
+- [🐬 Docker, Container, k8s 알아보기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%90%ACDocker,-Container,-k8s-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
+- [🌐 웹소켓 알아보기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%8C%90%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
+- [🧑‍💼 React‐Query로 안정적인 스트리밍을 위한 로딩 및 에러 관리하기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%92%BCReact%E2%80%90Query%EB%A1%9C-%EC%95%88%EC%A0%95%EC%A0%81%EC%9D%B8-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D%EC%9D%84-%EC%9C%84%ED%95%9C-%EB%A1%9C%EB%94%A9-%EB%B0%8F-%EC%97%90%EB%9F%AC-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
+- [📄 에러페이지-다루기](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%93%84%EC%97%90%EB%9F%AC%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
+- [📗 [React‐Query] useQuery속성 : Suspense](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%93%97%5BReact%E2%80%90Query%5D-useQuery%EC%86%8D%EC%84%B1-:-Suspense)
+- [📗 [React‐Query] useQuery속성 : onError](https://github.com/boostcampwm-2024/web22-LiBoo/wiki/%F0%9F%93%97%5BReact%E2%80%90Query%5D-useQuery%EC%86%8D%EC%84%B1-:-onError)
 
  
 ## 데일리 스크럼
