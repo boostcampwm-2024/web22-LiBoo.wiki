@@ -1,3 +1,5 @@
+자세한 문제 해결 과정은 [블로그](https://velog.io/@gominzip/Shared-Worker%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%B1%84%ED%8C%85%EC%9D%98-%EC%86%8C%EC%BC%93-%ED%86%B5%EC%8B%A0-%EA%B0%9C%EC%84%A0%EA%B8%B0)에서 확인 가능합니다.
+
 # 개선 계기
 
 기존 채팅의 소켓 통신의 경우, `채팅방 컴포넌트가 마운트`될 때마다 새로운 `connect`가 이루어지고 `언마운트 시 disconnect`를 진행했습니다.
