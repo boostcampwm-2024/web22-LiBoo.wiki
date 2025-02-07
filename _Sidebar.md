@@ -73,6 +73,7 @@
 - [🎤 week3](https://gominzip.notion.site/Week3-Web22-LiBoo-13e673f3719e80e2a6b0cf5fe10d603a?pvs=4)
 - [🎤 week4](https://gominzip.notion.site/Week4-Web22-LiBoo-13e673f3719e80e2a6b0cf5fe10d603a?pvs=4)
 - [🎤 week5](https://gominzip.notion.site/Week5-Web22-LiBoo-14c673f3719e80eeb14fe3f1f668e1fc?pvs=4)
+- [최종 발표 자료](https://drive.google.com/file/d/1hZmGoscjych72_uX0BZWNlsNOk3GzJSi/view?usp=sharing)
 
 ## 일기장
 - [📒 Diary](https://gominzip.notion.site/12d673f3719e8070bfcfdbaeb03112db?pvs=4)
